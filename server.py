@@ -6,6 +6,7 @@ Created on Wed Apr 27 14:37:00 2022
 """
 
 # Loading Libraries
+import os
 import googlemaps
 import pandas as pd
 import requests
@@ -123,7 +124,7 @@ app.config['SECRET_KEY'] = 'super secret key'
 loc = ''
 locs = []
 attraction = ''
-API_KEY = 'AIzaSyBxhrVX-8Pprg0g7JvxeCjUCV5QxaPhGu0'
+API_KEY = os.environ.get('GOOGLE_MAPS_API_KEY', '')
 # A decorator used to tell the application
 # Which URL is associated function
 
